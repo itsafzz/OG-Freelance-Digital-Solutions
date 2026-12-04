@@ -60,16 +60,16 @@ window.OG_CONTENT = {
   hero: {
     visible: true,
     label: "INDEPENDENT DIGITAL GROWTH & BUSINESS DEVELOPMENT PARTNERS",
-    headline: "We bring digital expertise and business growth together.",
+    headline: "	We help businesses grow online and build better client relationships.",
     paragraphs: [
-      "OG is an independent digital growth and marketing partnership combining technical expertise, strategic marketing and hands-on business development to help businesses strengthen their digital presence, reach the right audiences and create meaningful growth opportunities.",
-      "We bring together the technical execution of digital marketing and the commercial understanding of business development — giving clients a more connected approach to growth.",
+      "OG brings together digital marketing, website development and business development to help businesses improve their online presence, reach potential customers and grow their client base.",
+      "From building your digital presence to finding new business opportunities and managing client relationships, we offer these services through one collaborative team.",
     ],
     primaryCta: { label: "Discuss Your Growth Goals", href: "#contact" },
     secondaryCta: { label: "Explore What We Do", href: "#expertise" },
     credibility: [
-      "Technical Digital Expertise",
-      "Strategic Business Development",
+      "Digital Marketing & Website Development",
+      "Business Development & Client Management",
       "Global Project Experience",
     ],
     image: {
@@ -99,7 +99,7 @@ window.OG_CONTENT = {
         text: "Lead generation, prospect research, strategic outreach, campaign management, client acquisition, partnerships, relationship management and account growth.",
       },
     ],
-    closing: "Together, we work across the complete growth journey — from establishing digital visibility to developing meaningful commercial opportunities.",
+    closing: "Together, we work across the complete growth journey — from establishing digital visibility to developing meaningful perspective opportunities.",
   },
 
   /* ---- WHY OG ---- */
@@ -111,23 +111,23 @@ window.OG_CONTENT = {
     reasons: [
       {
         title: "Two complementary professional capabilities",
-        text: "Get technical digital execution and strategic business development through one collaborative partnership.",
+        text: "Grow your online presence, bring in more business clients, and manage customer relationships effortlessly with our team.",
       },
       {
-        title: "Direct founder involvement",
-        text: "Work directly with the professionals responsible for strategy, execution, communication and delivery. No unnecessary layers of account managers or complicated agency structures.",
+        title: "Work Directly With Us",
+        text: "Communicate directly with the people handling your project. We stay involved in planning, execution, communication and delivery.",
       },
       {
-        title: "Strategy connected to execution",
-        text: "We look beyond individual marketing activities. Our approach connects website performance, search visibility, outreach, customer acquisition and business objectives.",
+        title: "Focus on Real Business Needs",
+        text: "We look beyond website traffic and marketing activities. Our focus is helping your business become more visible, reach potential customers and create new business opportunities.",
       },
       {
         title: "Experience across different industries",
         text: "Our professional experience includes healthcare, pharmaceuticals, B2B technology, AI solutions, Agritech, Fintech, academic services, branding and international business environments.",
       },
       {
-        title: "Flexible and relationship-focused",
-        text: "We work through collaborative freelance partnerships, adapting our involvement to the business, project requirements and growth objectives.",
+        title: "Flexible Working Partnership",
+        text: "Whether you need help with a single project or ongoing support, we adapt our services to your business needs and requirements.",
       },
     ],
     closing: "A practical partnership built around expertise, accountability and business outcomes.",
@@ -141,11 +141,11 @@ window.OG_CONTENT = {
     columns: [
       {
         tag: "Muhammed Afsal",
-        title: "Digital Growth & Technical Marketing",
-        role: "Digital Growth & SEO Specialist",
-        description: "Technical digital expertise focused on improving website performance, search visibility and sustainable organic growth.",
+        title: "SEO Expert, Digital Marketing & Website Development",
+        role: "Digital Growth Specialist",
+        description: "I focus on helping businesses improve their websites, get found on Google, reach the right audience and build a stronger online presence.",
         groups: [
-          { title: "Technical SEO", items: ["Website audits and technical optimization", "Crawlability and indexing", "Website architecture", "Core Web Vitals", "Structured data and technical improvements"] },
+          { title: "Technical SEO", items: ["Website audits and technical optimization", "Website indexing improvements", "Website architecture", "Core Web Vitals", "Structured data and technical improvements"] },
           { title: "Organic Search Strategy", items: ["Keyword research and search intent", "Competitor research", "On-page SEO", "Content strategy and optimization", "Organic traffic growth"] },
           { title: "AEO, GEO & AI Search", items: ["Answer Engine Optimization", "Generative Engine Optimization", "AI search visibility", "Entity relevance and topical authority", "Content optimization for evolving search experiences"] },
           { title: "Website Development & Optimization", items: ["WordPress website development", "Website redesign and structure", "Landing page optimization", "SEO-friendly website architecture", "Website performance and analytics"] },
@@ -153,9 +153,9 @@ window.OG_CONTENT = {
       },
       {
         tag: "Shruti Franklin",
-        title: "Business Development & Client Growth",
-        role: "Business Development & Client Growth Strategist",
-        description: "Strategic business development experience focused on identifying opportunities, building relationships, acquiring clients and supporting sustainable business expansion.",
+        title: "Business Development & Client Management",
+        role: "Business Development & Client Growth",
+        description: "I focus on helping businesses find new opportunities, connect with potential clients, build professional relationships and manage existing customers.",
         groups: [
           { title: "Business Development", items: ["B2B business development", "Market and prospect research", "Lead generation", "Client acquisition", "Opportunity identification"] },
           { title: "Strategic Outreach & Campaigns", items: ["Email and direct outreach", "Prospect engagement", "Campaign planning and coordination", "Lead nurturing", "Business proposal development"] },
@@ -170,7 +170,7 @@ window.OG_CONTENT = {
   results: {
     visible: true,
     label: "04 — EXPERIENCE BACKED BY EVIDENCE",
-    headline: "Professional experience. Measurable digital performance. Documented business impact.",
+    headline: "Professional experience. Real project data. Documented results.",
 
     /* A. ORGANIC SEARCH PERFORMANCE
        Figures are shown EXACTLY as written (e.g. "8.89K"). They count up when scrolled into view.
@@ -179,7 +179,7 @@ window.OG_CONTENT = {
       visible: true,
       eyebrow: "A — ORGANIC SEARCH PERFORMANCE",
       title: "Selected professional project experience",
-      disclaimer: "Historical Google Search Console figures from selected professional projects completed in previous roles. They are not current live analytics and are not presented as results generated independently by OG.",
+      disclaimer: "The following figures are historical Google Search Console data from selected projects handled during previous professional roles. They are not current live figures or results generated independently by OG.",
       periodFallback: "Reporting period: 11/30/2026",
       items: [
         {
@@ -231,7 +231,7 @@ window.OG_CONTENT = {
       projectLabel: "B2B TECHNOLOGY & AI SOLUTIONS",
       title: "Organic visibility that supported inbound business enquiries",
       role: "SEO Analyst — Previous Professional Experience",
-      description: "Contributed to organic search visibility and inbound acquisition for a B2B technology and AI solutions company, targeting enterprise decision-makers across healthcare, pharmaceuticals, banking, manufacturing and technology.",
+      description: "I contributed to improving search visibility and attracting business enquiries for a B2B technology and AI solutions company serving businesses across healthcare, pharmaceuticals, banking, manufacturing and technology.",
       metricsHeading: "DOCUMENTED BUSINESS IMPACT",
       metrics: [
         { value: "30", label: "Inbound business enquiries", note: "Recorded in the internal lead tracker." },
@@ -249,7 +249,7 @@ window.OG_CONTENT = {
         "Industrial businesses",
       ],
       contributionHeading: "MY CONTRIBUTION",
-      contribution: "SEO strategy, keyword research, content optimization, technical SEO, organic search visibility and support for inbound opportunity handoffs.",
+      contribution: "SEO planning, keyword research, website content improvements, technical SEO and organic search visibility, along with support for passing relevant enquiries to internal teams.",
       attribution: "Historical professional experience. Business enquiry and opportunity figures are based on internal lead-tracking records from the previous company.",
     },
   },
